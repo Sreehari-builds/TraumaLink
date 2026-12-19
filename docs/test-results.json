@@ -1,0 +1,17 @@
+{
+  "passed_runs": 3,
+  "measurements": [
+    {
+      "request_visible_ms": 1328,
+      "acceptance_visible_ms": 864
+    },
+    {
+      "request_visible_ms": 1336,
+      "acceptance_visible_ms": 849
+    },
+    {
+      "request_visible_ms": 1362,
+      "acceptance_visible_ms": 850
+    }
+  ]
+}
