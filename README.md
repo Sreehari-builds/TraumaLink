@@ -116,12 +116,10 @@ The target outcome is faster exchange of incident information and readiness conf
 - Demo video (Google Drive): **Pending recording and upload.**
 - Pitch deck (Google Drive): **Pending final export and upload.**
 
-Replace these entries with the evaluator-accessible links before submission.
-
 ## 8. Team
 
 - **Sreehari P.** — B.Tech Electronics and Communication Engineering, Amrita Vishwa Vidyapeetham, Bengaluru.
-- **Teammate:** Pending confirmation.
+- **Tamanna J R.** B.Tech Electronics and Communication Engineering, Amrita Vishwa Vidyapeetham, Bengaluru.
 
 Actual roles and team name will be added after confirmation. The prototype was developed with ChatGPT-assisted coding; the team should review and understand the implementation before presenting.
 
