@@ -110,7 +110,7 @@ The target outcome is faster exchange of incident information and readiness conf
 - 
 ## 7. Demo and pitch links
 
-- Demo video (Google Drive): **[Pending recording and upload](https://drive.google.com/drive/folders/1MhvGI0xsbg-JXCvuOpfzdZVUER4BlyyB).**
+- Demo video (Google Drive): **[Demo](https://drive.google.com/drive/folders/1MhvGI0xsbg-JXCvuOpfzdZVUER4BlyyB).**
 
 ## 8. Team
 
