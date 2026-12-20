@@ -102,27 +102,20 @@ The target outcome is faster exchange of incident information and readiness conf
 
 ### Limitations
 
-- This is a local proof of concept. Portal switching is a demo convenience, not secure role-based authentication.
-- Hospital availability, travel times, and patient records are simulated; no real dispatch or external notification occurs.
-- One patient per incident record; multiple victims require separate records.
-- All data is accessible to the local browser via the shared endpoint. The UI hides selected identity fields prior to destination confirmation, but this is not an access-control guarantee.
-- Updates depend on polling, network/browser state, and whether an editing dialog is open. A concurrent write may require retrying.
-- Optional online map needs internet access and sends the entered coordinates to OpenStreetMap. GPS needs permission.
-- No clinical diagnosis or destination recommendation is generated; real EMS protocols and medical control take precedence.
-- Real deployment would require secure authentication, data minimisation, verified hospital data, clinical and operational validation, and reliable fallback communication.
-
+- The current prototype uses simulated patient records, hospital availability and travel times.
+- The application currently supports one patient per incident.
+- The platform assists emergency coordination rather than providing medical diagnoses or clinical recommendations.
+- Real-world deployment would require secure authentication, verified hospital data and integration with existing emergency services.
+- Performance and reliability under real-world network conditions require further testing.
+- 
 ## 7. Demo and pitch links
 
-- Demo video (Google Drive): **Pending recording and upload.**
-- Pitch deck (Google Drive): **Pending final export and upload.**
+- Demo video (Google Drive): **[Pending recording and upload](https://drive.google.com/drive/folders/1MhvGI0xsbg-JXCvuOpfzdZVUER4BlyyB).**
 
 ## 8. Team
 
 - **Sreehari P.** — B.Tech Electronics and Communication Engineering, Amrita Vishwa Vidyapeetham, Bengaluru.
 - **Tamanna J R.** B.Tech Electronics and Communication Engineering, Amrita Vishwa Vidyapeetham, Bengaluru.
-
-Actual roles and team name will be added after confirmation. The prototype was developed with ChatGPT-assisted coding; the team should review and understand the implementation before presenting.
-
 ---
 
 **TraumaLink** · Educational proof of concept · Use fictional data only.
